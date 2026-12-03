@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugin": ["./palantir-proxy.ts"],
+  "plugins": ["./palantir-proxy"],
   "mcp": {
     "openscad": {
       "type": "local",
@@ -45,16 +45,16 @@
           "interleaved": "reasoning_content",
           "limit": { "context": 150000, "output": 32000 }
         },
-        "palantir-fast": {
-          "name": "Palantir Fast (RID factice)",
+        "palantir-gp": {
+          "name": "Palantir GP",
           "tool_call": true,
           "attachment": true,
           "reasoning": true,
           "interleaved": "reasoning_content",
           "limit": { "context": 150000, "output": 32000 }
         },
-        "palantir-smart": {
-          "name": "Palantir Smart (RID factice)",
+        "palantir-neon": {
+          "name": "Palantir Neon",
           "tool_call": true,
           "attachment": true,
           "reasoning": true,
